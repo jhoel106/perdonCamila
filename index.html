@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Para mi Linda</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body oncontextmenu="return false;">
+
+    <audio id="miMusica" loop>
+        <source src="musica.mp3" type="audio/mpeg">
+    </audio>
+
+    <section id="step1" class="screen main-dark">
+        <div class="stars-container"></div>
+        <div class="glass-card">
+            <h1 class="title">Hola, Camila</h1>
+            <p>He construido esto para ti, Linda.</p>
+            <button class="btn-primary" onclick="nextStep(2)">Empezar recorrido</button>
+        </div>
+    </section>
+
+    <section id="step2" class="screen main-dark hidden">
+        <h2 class="section-title">Nuestra Historia en la Distancia</h2>
+        
+        <div class="timeline-container">
+            <div class="timeline-card">
+                <div class="card-icon">📞</div>
+                <div class="card-text">
+                    <span class="card-date">27 de Agosto</span>
+                    <h3>Nuestras 12 horas</h3>
+                    <p>Esa vez que nos quedamos dormidos en llamada... casi 12 horas juntos. Fue sentirte cerca a pesar de todo.</p>
+                </div>
+            </div>
+
+            <div class="timeline-card">
+                <div class="card-icon">🎮</div>
+                <div class="card-text">
+                    <span class="card-date">24 de Septiembre</span>
+                    <h3>Duo en la batalla</h3>
+                    <p>Nuestra primera partida en Mobile Legends. Dárate tu Hello Kitty fue mi forma de decirte que quiero ser siempre tu equipo.</p>
+                </div>
+            </div>
+
+            <div class="timeline-card">
+                <div class="card-icon">✨</div>
+                <div class="card-text">
+                    <span class="card-date">11 de Octubre</span>
+                    <h3>Un consuelo curioso</h3>
+                    <p>Me sentía mal y me animaste hablando de funerales. Solo tú podías hacerme reír así en un momento difícil.</p>
+                </div>
+            </div>
+
+            <div class="timeline-card">
+                <div class="card-icon">📱</div>
+                <div class="card-text">
+                    <span class="card-date">12 de Noviembre</span>
+                    <h3>Tu nombre en mi perfil</h3>
+                    <p>C-A-M-I-L-A. Cada letra en TikTok para que todos supieran quién es la dueña de mis compartidos.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="glass-card letter-box">
+            <h2 class="letter-title">Para mi Linda...</h2>
+            <div class="letter-content">
+                <p>Camila, BB, lamento profundamente haber realizado cosas malas e hirientes para ti. No tomé en cuenta tus sentimientos ni tus indirectas, y hoy me doy cuenta de cuánto te fallé.</p>
+                
+                <div class="heart-container">
+                    <button class="btn-heart" onclick="createHearts()">Te quiero ❤️</button>
+                </div>
+
+                <p>Estoy haciendo cambios reales. Espero que me permitas demostrarte con hechos que mi amor es más grande que mis errores.</p>
+            </div>
+            <button class="btn-primary" onclick="nextStep(3)">Continuar a mi promesa</button>
+        </div>
+    </section>
+
+    <section id="step3" class="screen pink-page hidden">
+        <div class="pink-content">
+            <h2 class="pink-title">Una última cosa...</h2>
+            <div class="question-box">
+                <p>¿Me permites demostrarte con hechos que todo será diferente a partir de ahora?</p>
+                <p class="small-text">Prometo cuidarte y valorarte como siempre debí hacerlo.</p>
+                <button class="btn-accept" onclick="finalAccept()">Sí, acepto tus disculpas</button>
+            </div>
+        </div>
+        <div id="customModal" class="modal-overlay hidden">
+        <div class="modal-box">
+            <span class="modal-icon">💖</span>
+            <h3>¡Gracias, mi niña linda!</h3>
+            <p>Te prometo de todo corazón que todo mejorará y que será diferente. Gracias por darme esta oportunidad.</p>
+            <button class="btn-final-close" onclick="closeAndRedirect()">Hablemos ❤️</button>
+        </div>
+    </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
